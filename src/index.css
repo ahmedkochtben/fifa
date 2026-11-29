@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+
+:root {
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Rajdhani', 'Inter', sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: #05070c;
+  color: #e7ebf5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 { font-family: var(--font-display); }
+
+a { text-decoration: none; }
+
+::selection { background: #f2c14e; color: #15120a; }
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #05070c; }
+::-webkit-scrollbar-thumb { background: #22262f; border-radius: 10px; }

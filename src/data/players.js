@@ -1,0 +1,13 @@
+const players = [
+  { id: 1, name: 'Ronaldinho', team: 'FC Barcelona', nationality: 'Brésil', flag: '🇧🇷', jerseyNumber: 10, age: 44, rating: 91, position: 'LW', pac: 88, sho: 90, pas: 87, dri: 95, def: 35, phy: 78, height: '1.82 m', foot: 'Droit', value: '€45M', contractUntil: '2027' },
+  { id: 2, name: 'Marc-André ter Stegen', team: 'FC Barcelona', nationality: 'Allemagne', flag: '🇩🇪', jerseyNumber: 1, age: 32, rating: 90, position: 'GK', pac: 52, sho: 15, pas: 75, dri: 72, def: 16, phy: 78, height: '1.87 m', foot: 'Gauche', value: '€38M', contractUntil: '2028' },
+  { id: 3, name: 'Ronald Araújo', team: 'FC Barcelona', nationality: 'Uruguay', flag: '🇺🇾', jerseyNumber: 4, age: 25, rating: 87, position: 'CB', pac: 79, sho: 45, pas: 68, dri: 72, def: 87, phy: 88, height: '1.88 m', foot: 'Droit', value: '€52M', contractUntil: '2029' },
+  { id: 4, name: 'Jules Koundé', team: 'FC Barcelona', nationality: 'France', flag: '🇫🇷', jerseyNumber: 23, age: 26, rating: 86, position: 'RB', pac: 85, sho: 56, pas: 74, dri: 80, def: 85, phy: 88, height: '1.78 m', foot: 'Droit', value: '€48M', contractUntil: '2027' },
+  { id: 5, name: 'Pedri', team: 'FC Barcelona', nationality: 'Espagne', flag: '🇪🇸', jerseyNumber: 8, age: 22, rating: 88, position: 'CM', pac: 74, sho: 78, pas: 90, dri: 90, def: 65, phy: 66, height: '1.74 m', foot: 'Droit', value: '€90M', contractUntil: '2030' },
+  { id: 6, name: 'Gavi', team: 'FC Barcelona', nationality: 'Espagne', flag: '🇪🇸', jerseyNumber: 6, age: 21, rating: 87, position: 'CM', pac: 78, sho: 74, pas: 86, dri: 88, def: 68, phy: 73, height: '1.73 m', foot: 'Droit', value: '€70M', contractUntil: '2030' },
+  { id: 7, name: 'Frenkie de Jong', team: 'FC Barcelona', nationality: 'Pays-Bas', flag: '🇳🇱', jerseyNumber: 21, age: 27, rating: 87, position: 'CM', pac: 76, sho: 72, pas: 85, dri: 87, def: 78, phy: 77, height: '1.80 m', foot: 'Droit', value: '€65M', contractUntil: '2026' },
+  { id: 8, name: 'Robert Lewandowski', team: 'FC Barcelona', nationality: 'Pologne', flag: '🇵🇱', jerseyNumber: 9, age: 36, rating: 91, position: 'ST', pac: 78, sho: 92, pas: 79, dri: 86, def: 44, phy: 82, height: '1.85 m', foot: 'Droit', value: '€15M', contractUntil: '2026' },
+  { id: 9, name: 'Raphinha', team: 'FC Barcelona', nationality: 'Brésil', flag: '🇧🇷', jerseyNumber: 11, age: 28, rating: 86, position: 'RW', pac: 90, sho: 83, pas: 78, dri: 86, def: 42, phy: 71, height: '1.76 m', foot: 'Droit', value: '€60M', contractUntil: '2027' },
+  { id: 10, name: 'Lamine Yamal', team: 'FC Barcelona', nationality: 'Espagne', flag: '🇪🇸', jerseyNumber: 19, age: 18, rating: 88, position: 'RW', pac: 93, sho: 82, pas: 82, dri: 90, def: 30, phy: 65, height: '1.80 m', foot: 'Gauche', value: '€140M', contractUntil: '2031' },
+]
+export default players
